@@ -1,0 +1,13 @@
+state_shape=(1280, 3000)
+train_snapshots=122
+predict_steps=2878
+rank=10
+ridge=1.000000000000e-08
+rho=1.001526758806e+00
+unstable=2
+l2_mean=1.314422105401e-08
+l2_max=5.079599068140e-08
+l2_max_pred_offset=2878
+l2_max_global_step=2948913
+linf_mean=4.802946585514e-08
+linf_max=2.250640616299e-07

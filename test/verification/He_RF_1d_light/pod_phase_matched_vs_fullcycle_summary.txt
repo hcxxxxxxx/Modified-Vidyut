@@ -1,0 +1,13 @@
+phase_rows=100
+phase_missing_pred=0
+phase_missing_truth=0
+full_rows=1319
+full_rel_l2_mean=1.3963031542123934
+full_rel_l2_median=0.08430126132046584
+full_rel_l2_max=1680.1149939800407
+phase_rel_l2_mean=0.00012329102929883412
+phase_rel_l2_median=9.525008715703594e-05
+phase_rel_l2_max=0.00038691099953547736
+common_steps=36
+common_rel_l2_improve_mean(full-phase)=0.132546441505608
+common_rel_l2_improve_median(full-phase)=0.08427399903730863

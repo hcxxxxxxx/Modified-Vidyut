@@ -1,0 +1,8 @@
+Per-species cumulative error comparison (DMD vs phase-repeat baseline)
+cycle_len=3687, rank={'comp': 4, 'dmd_mean': 0.46363446121908153, 'rep_mean': 0.8836448289533179, 'dmd_end': 0.6825466822402989, 'rep_end': 0.7701753045338053, 'dmd_cum_mean_end': 0.4636344612190816, 'rep_cum_mean_end': 0.8836448289533174, 'dmd_cum_energy_end': 0.5681056132437426, 'rep_cum_energy_end': 0.8606799491517542, 'cum_energy_ratio_end': 0.6600660487137419, 'q25_ratio': 0.30965392581720724, 'q50_ratio': 0.5280890733631309, 'q75_ratio': 0.5398420595323, 'q100_ratio': 0.6600660487137419}, ridge=1.000e-08
+
+comp=0000 | cumEnergy_end DMD=1.776013e-01, Repeat=1.278809e-01, Ratio=1.388803e+00 | q25/q50/q75/q100 ratio=3.520e-01/1.100e+00/1.342e+00/1.389e+00
+comp=0001 | cumEnergy_end DMD=9.377558e-12, Repeat=0.000000e+00, Ratio=9.377558e+288 | q25/q50/q75/q100 ratio=2.038e+288/4.102e+288/6.385e+288/9.378e+288
+comp=0002 | cumEnergy_end DMD=2.193020e-02, Repeat=5.971752e-02, Ratio=3.672323e-01 | q25/q50/q75/q100 ratio=1.222e-01/2.327e-01/2.792e-01/3.672e-01
+comp=0003 | cumEnergy_end DMD=5.557470e-01, Repeat=8.684287e-01, Ratio=6.399455e-01 | q25/q50/q75/q100 ratio=2.942e-01/5.047e-01/5.198e-01/6.399e-01
+comp=0004 | cumEnergy_end DMD=5.681056e-01, Repeat=8.606799e-01, Ratio=6.600660e-01 | q25/q50/q75/q100 ratio=3.097e-01/5.281e-01/5.398e-01/6.601e-01

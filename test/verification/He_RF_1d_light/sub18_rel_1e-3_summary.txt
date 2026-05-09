@@ -1,0 +1,8 @@
+total_steps=1318
+threshold=0.001
+count_le_threshold=6
+ratio_le_threshold=0.004552352048558422
+first_ok_step=2953288
+last_ok_step=2953293
+first_exceed_step=2953294
+last_exceed_step=2954605

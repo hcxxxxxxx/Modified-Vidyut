@@ -1,0 +1,19 @@
+start_step=2953288, n_steps=3687, n_models=18
+submodel 0: count=205, first=2953288, second=2953306, third=2953324, last=2956960
+submodel 1: count=205, first=2953289, second=2953307, third=2953325, last=2956961
+submodel 2: count=205, first=2953290, second=2953308, third=2953326, last=2956962
+submodel 3: count=205, first=2953291, second=2953309, third=2953327, last=2956963
+submodel 4: count=205, first=2953292, second=2953310, third=2953328, last=2956964
+submodel 5: count=205, first=2953293, second=2953311, third=2953329, last=2956965
+submodel 6: count=205, first=2953294, second=2953312, third=2953330, last=2956966
+submodel 7: count=205, first=2953295, second=2953313, third=2953331, last=2956967
+submodel 8: count=205, first=2953296, second=2953314, third=2953332, last=2956968
+submodel 9: count=205, first=2953297, second=2953315, third=2953333, last=2956969
+submodel 10: count=205, first=2953298, second=2953316, third=2953334, last=2956970
+submodel 11: count=205, first=2953299, second=2953317, third=2953335, last=2956971
+submodel 12: count=205, first=2953300, second=2953318, third=2953336, last=2956972
+submodel 13: count=205, first=2953301, second=2953319, third=2953337, last=2956973
+submodel 14: count=205, first=2953302, second=2953320, third=2953338, last=2956974
+submodel 15: count=204, first=2953303, second=2953321, third=2953339, last=2956957
+submodel 16: count=204, first=2953304, second=2953322, third=2953340, last=2956958
+submodel 17: count=204, first=2953305, second=2953323, third=2953341, last=2956959

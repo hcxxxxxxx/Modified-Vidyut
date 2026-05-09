@@ -1,0 +1,7 @@
+EDMD on one steady cycle
+X shape=(256, 99)
+dictionary dim=45, samples=99
+r_pod=8, ridge=1e-06
+one_step_rel_fit=6.357733832682e-03
+rollout_rel_err_100=nan
+rho_Kpsi=1.089632737031e+00, unstable=4

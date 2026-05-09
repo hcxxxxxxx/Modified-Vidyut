@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run phase-replace 802->3000 (2 cores, visible)",
+			"type": "shell",
+			"command": "cd /Users/hanchenxi/Downloads/vidyut3d-main/test/verification/He_RF_1d && mpirun -np 2 /Users/hanchenxi/Downloads/vidyut3d-main/test/verification/He_RF_1d/vidyut1d.gnu.MPI.ex inputs1d_pod_801_mod18_single_predict802_fullcycle",
+			"isBackground": true
+		}
+	]
+}

@@ -1,0 +1,38 @@
+{
+  "folders": [
+    {
+      "path": "Source"
+    },
+    {
+      "path": "test/models"
+    },
+    {
+      "path": "mechanisms"
+    },
+    {
+      "path": "docs"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/He_RF_1d/**": true,
+      "**/Submodules/amrex/Tests/**": true
+    },
+    "search.exclude": {
+      "**/He_RF_1d/**": true,
+      "**/Submodules/amrex/Tests/**": true
+    },
+    "files.watcherExclude": {
+      "**/He_RF_1d/**": true,
+      "**/Submodules/amrex/Tests/**": true
+    },
+    "C_Cpp.workspaceParsingPriority": "low",
+    "C_Cpp.files.exclude": {
+      "**/He_RF_1d/**": true,
+      "**/Submodules/amrex/Tests/**": true
+    },
+    "clangd.arguments": [
+      "--background-index=0"
+    ]
+  }
+}

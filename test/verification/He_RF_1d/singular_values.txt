@@ -1,0 +1,3 @@
+# Singular values from POD-SVD analysis
+# Index  Singular_Value
+0  8.900625189555e+00

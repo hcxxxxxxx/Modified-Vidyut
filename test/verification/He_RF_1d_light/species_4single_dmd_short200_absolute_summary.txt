@@ -1,0 +1,6 @@
+Absolute error summary for 4 single-species DMD (train=200,pred=200)
+
+comp=0000 rank= 6 | L2 abs mean DMD=6.407336e+12, Repeat=2.973273e+14, ratio=2.154977e-02 | Linf abs mean DMD=2.618494e+12, Repeat=1.419900e+14, ratio=1.844139e-02
+comp=0002 rank=29 | L2 abs mean DMD=2.415913e+11, Repeat=1.960406e+13, ratio=1.232353e-02 | Linf abs mean DMD=1.484160e+11, Repeat=1.162212e+13, ratio=1.277013e-02
+comp=0003 rank= 3 | L2 abs mean DMD=2.668154e+09, Repeat=3.572081e+10, ratio=7.469468e-02 | Linf abs mean DMD=7.237571e+08, Repeat=2.317500e+09, ratio=3.123008e-01
+comp=0004 rank=25 | L2 abs mean DMD=1.227866e+09, Repeat=1.285543e+10, ratio=9.551337e-02 | Linf abs mean DMD=9.361575e+07, Repeat=8.349500e+08, ratio=1.121214e-01

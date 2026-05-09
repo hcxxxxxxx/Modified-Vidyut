@@ -1,0 +1,15 @@
+state_shape=(1280, 8000)
+train_snapshots=122
+cycle_len=3687
+rank=10
+ridge=1.000000000000e-08
+cycle1_l2_mean=2.760183099804e-08
+cycle1_l2_max=1.804632884814e-07
+cycle2_l2_mean=7.620992798230e-06
+cycle2_l2_max=5.088621537339e-05
+cycle1_linf_mean=1.151882688379e-07
+cycle1_linf_max=8.073758300910e-07
+cycle2_linf_mean=3.450561087131e-05
+cycle2_linf_max=2.280548758564e-04
+cycle1_end_l2=1.804632884814e-07
+cycle2_end_l2=5.088621537339e-05

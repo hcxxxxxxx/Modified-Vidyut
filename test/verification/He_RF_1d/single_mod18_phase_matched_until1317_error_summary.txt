@@ -1,0 +1,10 @@
+single-mod18 phase-matched error summary (until crash)
+rows_used=1317
+missing_truth=0
+shape_mismatch=0
+slot_range=1..1317
+step_range=2953288..2954604
+l2_rel_min=0.000000e+00
+l2_rel_mean=0.000000e+00
+l2_rel_max=0.000000e+00 at slot=1, step=2953288
+last_slot=1317, last_step=2954604, last_l2_rel=0.000000e+00, last_max_abs=0.000000e+00

@@ -1,0 +1,9 @@
+DMDc prediction vs pure-MLMG baseline summary
+pred file: predicted_potential_data.txt
+truth dir: baseline_pure_mlmg_cycle1
+pred shape (space x time): 256 x 200
+matched steps: 200
+
+L2 relative error: mean=9.997786e-01, max=9.999029e-01 (step 206), min=9.756947e-01 (step 201)
+Linf relative error: mean=9.997777e-01, max=9.999026e-01
+Pointwise max relative error: mean=9.997905e-01, max=9.999133e-01

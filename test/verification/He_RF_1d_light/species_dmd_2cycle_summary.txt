@@ -1,0 +1,12 @@
+steps_per_cycle=3687
+predict_steps=7374
+rank=10
+ridge=1.000000000000e-08
+rho=1.001526758806e+00
+unstable=2
+norm_ratio_step1=1.000000000005e+00
+norm_ratio_1cycle=1.000000016089e+00
+norm_ratio_2cycle=1.000000080973e+00
+overlap_steps=2878
+overlap_l2_mean=1.314422105401e-08
+overlap_l2_max=5.079599068140e-08

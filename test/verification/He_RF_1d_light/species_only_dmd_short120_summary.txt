@@ -1,0 +1,8 @@
+state_shape=(1280, 122)
+nx=256, ncomp=5, nsteps=122
+best_rank=10
+best_ridge=1.000000000000e-08
+best_rollout_rel=1.262531874081e-10
+best_step_mean=1.102103663335e-10
+best_rho=1.000000000007e+00
+best_unstable=0

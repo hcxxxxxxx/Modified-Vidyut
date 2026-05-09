@@ -1,0 +1,12 @@
+cycle_len=3687
+ridge=1.000000000000e-08
+rank_candidates=1..30
+
+global_block_mean=1.316536192301e-09
+global_block_max=2.555514817236e-09
+global_mono_rank10_mean=1.918277539082e-09
+global_mono_rank10_max=3.253729745559e-09
+global_repeat_mean=1.887793159497e-09
+global_repeat_max=3.087615461034e-09
+block_over_mono_mean=6.863116339937e-01
+block_over_repeat_mean=6.973943017422e-01

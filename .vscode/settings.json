@@ -1,0 +1,39 @@
+{
+  "files.exclude": {
+    "**/test/verification/He_RF_1d/**": true,
+    "**/test/verification/He_RF_1d/truth*": true,
+    "**/test/verification/He_RF_1d/plt*": true,
+    "**/test/verification/He_RF_1d/*.log": true,
+    "**/test/verification/He_RF_1d/pod_results": true,
+    "**/test/verification/He_RF_1d/_archive_logs": true,
+    "**/Submodules/amrex/Tests/**": true
+  },
+  "search.exclude": {
+    "**/test/verification/He_RF_1d/**": true,
+    "**/test/verification/He_RF_1d/truth*": true,
+    "**/test/verification/He_RF_1d/plt*": true,
+    "**/test/verification/He_RF_1d/*.log": true,
+    "**/test/verification/He_RF_1d/pod_results/**": true,
+    "**/test/verification/He_RF_1d/_archive_logs/**": true,
+    "**/Submodules/amrex/Tests/**": true
+  },
+  "files.watcherExclude": {
+    "**/test/verification/He_RF_1d/**": true,
+    "**/test/verification/He_RF_1d/truth*": true,
+    "**/test/verification/He_RF_1d/truth*/*": true,
+    "**/test/verification/He_RF_1d/plt*": true,
+    "**/test/verification/He_RF_1d/plt*/*": true,
+    "**/test/verification/He_RF_1d/*.log": true,
+    "**/test/verification/He_RF_1d/pod_results/**": true,
+    "**/test/verification/He_RF_1d/_archive_logs/**": true,
+    "**/Submodules/amrex/Tests/**": true
+  },
+  "C_Cpp.workspaceParsingPriority": "low",
+  "C_Cpp.files.exclude": {
+    "**/test/verification/He_RF_1d/**": true,
+    "**/Submodules/amrex/Tests/**": true
+  },
+  "clangd.arguments": [
+    "--background-index=0"
+  ]
+}

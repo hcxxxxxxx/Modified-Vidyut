@@ -1,0 +1,7 @@
+Comparison basis:
+- 100/150: slot-level POD prediction files vs truth
+- 200: POD rows extracted from phase_matched200_hybrid_vs_truth802_error.csv
+
+1. sample150_sigma1e8_24modes: mean=0.0000000000000000e+00, median=0.0000000000000000e+00, max=0.0000000000000000e+00, n=150
+2. sample100_sigma1e8_24modes: mean=1.2329102929883412e-04, median=9.5250087157035940e-05, max=3.8691099953547736e-04, n=100
+3. sample200_hybrid_PODrows: mean=2.4269683046891188e-04, median=2.3111552534958924e-04, max=6.3687763205301691e-04, n=200

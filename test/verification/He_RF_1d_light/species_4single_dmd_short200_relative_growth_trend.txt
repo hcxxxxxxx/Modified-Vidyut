@@ -1,0 +1,6 @@
+Relative error growth trend (DMD vs repeat) over 200-step prediction
+
+comp=0000: DMD [1/50/100/150/end]=5.318e-05/3.846e-04/8.756e-04/1.649e-03/2.838e-03, end/start=5.337e+01, slope=1.332e-05 per step; Repeat [1/50/100/150/end]=8.439e-02/5.741e-02/4.572e-02/3.923e-02/3.554e-02, end/start=4.211e-01, slope=-2.068e-04 per step
+comp=0002: DMD [1/50/100/150/end]=3.070e-07/7.045e-06/3.025e-05/6.736e-05/1.152e-04, end/start=3.752e+02, slope=5.902e-07 per step; Repeat [1/50/100/150/end]=2.402e-03/2.992e-03/3.313e-03/3.512e-03/3.645e-03, end/start=1.518e+00, slope=5.663e-06 per step
+comp=0003: DMD [1/50/100/150/end]=2.829e-06/2.940e-05/1.108e-04/2.713e-04/5.568e-04, end/start=1.968e+02, slope=2.579e-06 per step; Repeat [1/50/100/150/end]=2.014e-03/2.058e-03/2.169e-03/2.359e-03/2.672e-03, end/start=1.327e+00, slope=3.147e-06 per step
+comp=0004: DMD [1/50/100/150/end]=2.571e-06/1.202e-05/4.893e-05/1.222e-04/2.504e-04, end/start=9.738e+01, slope=1.162e-06 per step; Repeat [1/50/100/150/end]=7.208e-04/7.352e-04/7.789e-04/8.515e-04/9.811e-04, end/start=1.361e+00, slope=1.248e-06 per step

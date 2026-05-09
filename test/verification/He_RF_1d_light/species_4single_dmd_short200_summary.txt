@@ -1,0 +1,7 @@
+Four single-species DMD models (exclude comp=0001), short horizon
+train_len=200, pred_len=200, ridge=1.000e-08, rank_candidates=1..30
+
+comp=0000 rank= 6 | DMD mean/max/end=1.070668e-03/2.837874e-03/2.837874e-03 | repeat mean/max/end=4.961682e-02/8.439183e-02/3.553540e-02 | dmd_over_repeat_mean=2.157874e-02
+comp=0002 rank=29 | DMD mean/max/end=3.977331e-05/1.151788e-04/1.151788e-04 | repeat mean/max/end=3.226899e-03/3.645132e-03/3.645132e-03 | dmd_over_repeat_mean=1.232555e-02
+comp=0003 rank= 3 | DMD mean/max/end=1.661135e-04/5.567596e-04/5.567596e-04 | repeat mean/max/end=2.225287e-03/2.672482e-03/2.672482e-03 | dmd_over_repeat_mean=7.464814e-02
+comp=0004 rank=25 | DMD mean/max/end=7.663488e-05/2.503844e-04/2.503844e-04 | repeat mean/max/end=8.025236e-04/9.810962e-04/9.810962e-04 | dmd_over_repeat_mean=9.549236e-02

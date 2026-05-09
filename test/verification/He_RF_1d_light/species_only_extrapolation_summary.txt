@@ -1,0 +1,11 @@
+state_shape=(1280, 122)
+rank=10
+ridge=1.000000000000e-08
+rho=1.001526758806e+00
+unstable=2
+finite=1
+norm_ratio_step1=1.000000000005e+00
+norm_ratio_step50=1.000000000229e+00
+norm_ratio_step100=1.000000000458e+00
+norm_ratio_step150=1.000000000687e+00
+norm_ratio_step200=1.000000000916e+00

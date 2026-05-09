@@ -1,0 +1,12 @@
+cycle_len=3687
+dmd_rel_l2_mean=1.918277539082e-09
+repeat_rel_l2_mean=1.887793159497e-09
+dmd_end_rel_l2=2.503981238618e-09
+repeat_end_rel_l2=1.772080843218e-09
+dmd_cum_mean_end=1.918277539082e-09
+repeat_cum_mean_end=1.887793159497e-09
+dmd_cum_sum_ratio_end=1.918277539082e-09
+repeat_cum_sum_ratio_end=1.887793159497e-09
+dmd_cum_energy_end=2.137185586447e-09
+repeat_cum_energy_end=1.911198295188e-09
+dmd_over_repeat_cum_energy_end=1.118243769801e+00

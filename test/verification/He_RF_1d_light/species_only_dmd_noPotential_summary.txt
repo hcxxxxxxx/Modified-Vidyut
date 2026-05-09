@@ -1,0 +1,9 @@
+plotfiles=41 plt00000..plt00040
+variables=['E', 'HE', 'HEp', 'HEm', 'HE2m']
+state_shape=(80, 41)
+train=30 test=12 rank=20 ridge=1e-06
+rollout_rel=2.752686241909e-02
+step_rel_min=3.682856318104e-03
+step_rel_mean=2.426493193878e-02
+step_rel_max=4.510074420057e-02
+rho=1.003682863641e+00 unstable=1
